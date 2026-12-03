@@ -160,6 +160,80 @@
     .flashcard{padding:24px 16px;}
     .flashcard .word{font-size:26px;}
   }
+
+  /* ---------- Verbs tab ---------- */
+  .vsubs{display:flex; gap:6px; margin-bottom:16px; flex-wrap:wrap; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;}
+  .vsub{appearance:none; border:none; border-bottom:2px solid transparent; background:none; padding:6px 10px; font-size:14px; color:var(--muted); cursor:pointer;}
+  .vsub.active{color:var(--navy-deep); border-bottom-color:var(--red); font-weight:600;}
+  .vlbl{display:block; font-size:12px; color:var(--muted); margin-bottom:4px;}
+  .vinput{width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:6px; font-family:inherit; font-size:14px; background:#fff;}
+  .vcheck{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:13px; color:var(--muted); display:flex; align-items:center; gap:6px;}
+  .vlayout{display:grid; grid-template-columns:220px 1fr; gap:18px; align-items:start;}
+  .vside{background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:10px 0 4px; position:sticky; top:10px;}
+  .vside .result-count{padding:0 12px 6px;}
+  #verbList{list-style:none; margin:0; padding:0; max-height:600px; overflow:auto; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;}
+  #verbList li{padding:6px 12px; cursor:pointer; border-left:3px solid transparent; display:flex; flex-direction:column;}
+  #verbList li:hover{background:var(--cream);}
+  #verbList li.sel{background:#eef2f7; border-left-color:var(--navy-deep);}
+  #verbList .lf{font-size:14px; color:var(--navy-deep);}
+  #verbList .le{font-size:11px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+  .vhead{display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; margin-bottom:12px;}
+  .vinf{font-size:34px; color:var(--navy-deep); line-height:1.1;}
+  .ven{font-style:italic; color:var(--muted); font-size:17px; margin-top:4px;}
+  .chips{display:flex; gap:6px; flex-wrap:wrap; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;}
+  .chip{font-size:11px; padding:3px 9px; border-radius:999px; background:#eee8dc; color:var(--ink);}
+  .chip-etre{background:#f6e2df; color:var(--red);}
+  .chip-lv{background:transparent; border:1px solid var(--gold); color:var(--gold); font-weight:600;}
+  .agree-strip{display:flex; flex-wrap:wrap; gap:6px 16px; align-items:baseline; background:#fff; border:1px solid var(--line); border-radius:8px; padding:10px 14px; margin-bottom:10px; font-size:16px;}
+  .agree-strip .lbl{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:.04em;}
+  .agree-strip i{font-style:normal; color:var(--muted); font-size:12px; margin-right:3px;}
+  .muted{color:var(--muted); font-size:13px;}
+  .vnotes{margin:0 0 12px; padding-left:20px; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:13px; color:var(--ink);}
+  .vnotes li{margin:2px 0;}
+  .tgrid{display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:12px;}
+  .tcard{background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:12px 14px;}
+  .tname{font-weight:600; color:var(--navy-deep); font-size:16px;}
+  .ten{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:11px; color:var(--muted); margin:2px 0 8px;}
+  table.conj{font-family:inherit; font-size:15px;}
+  table.conj td{padding:3px 0; border:none; vertical-align:top;}
+  table.conj td.pr{color:var(--muted); width:46px; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:12px; padding-top:5px; cursor:help;}
+  table.conj tr.on-row td{color:var(--muted);}
+  b.end{color:var(--red); font-weight:600;}
+  b.agr{color:#fff; background:var(--gold); border-radius:3px; padding:0 2px; font-weight:600;}
+  .slash{color:var(--line);}
+  .legend{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:12px; color:var(--muted); margin-top:12px;}
+  /* drill */
+  #drillArea{display:flex; justify-content:center;}
+  .dq{width:100%; max-width:520px; background:#fff; border:1px solid var(--line); border-radius:16px; padding:24px 26px; box-shadow:0 2px 0 var(--line); text-align:center;}
+  .dtense{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:12px; color:var(--red); text-transform:uppercase; letter-spacing:.05em; font-weight:600;}
+  .dtense span{color:var(--muted); text-transform:none; letter-spacing:0; font-weight:400;}
+  .dverb{font-size:20px; color:var(--navy-deep); margin:10px 0 4px;}
+  .dverb span{font-style:italic; color:var(--muted); font-size:15px;}
+  .dprompt{margin:14px 0;}
+  .dwho{font-size:34px; color:var(--navy-deep);}
+  .dtag{display:block; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:13px; color:var(--muted);}
+  #drillInput{width:100%; font-size:22px; padding:10px 14px; border:2px solid var(--line); border-radius:10px; font-family:inherit; text-align:center;}
+  #drillInput:focus{outline:none; border-color:var(--navy);}
+  .daccents{display:flex; gap:4px; justify-content:center; flex-wrap:wrap; margin:8px 0;}
+  .daccents button{border:1px solid var(--line); background:var(--cream); border-radius:6px; width:30px; height:30px; font-size:15px; cursor:pointer; font-family:inherit;}
+  .daccents button:hover{border-color:var(--navy);}
+  .dfb{min-height:28px; font-size:17px; margin:8px 0;}
+  .dfb .ok{color:#3d7a4f;} .dfb .bad{color:var(--red);}
+  .dfb b{color:var(--navy-deep);}
+  .dbtns{display:flex; gap:10px; justify-content:center;}
+  /* guide */
+  .guide h3{margin:0 0 10px; color:var(--navy-deep); font-size:19px;}
+  .guide p{line-height:1.55; margin:8px 0;}
+  .guide .tip{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:13px; background:var(--cream); border-left:3px solid var(--gold); padding:8px 12px; border-radius:0 6px 6px 0;}
+  table.gtable{font-family:inherit; font-size:15px; margin:6px 0;}
+  table.gtable th{cursor:default; font-size:11px;}
+  table.gtable td{vertical-align:top; padding:6px 10px;}
+  table.gtable.endings td{font-size:16px;}
+  @media (max-width:760px){
+    .vlayout{grid-template-columns:1fr;}
+    .vside{position:static;}
+    #verbList{max-height:240px;}
+  }
 </style>
 </head>
 <body>
@@ -172,6 +246,7 @@
   <nav class="tabs">
     <button class="tab-btn active" data-tab="flash">Flashcards</button>
     <button class="tab-btn" data-tab="browse">Browse</button>
+    <button class="tab-btn" data-tab="verbs">Verbs</button>
   </nav>
 
   <section id="tab-flash" class="active">
@@ -248,6 +323,143 @@
             </tr>
           </thead>
           <tbody id="browseBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-verbs">
+    <div class="vsubs">
+      <button class="vsub active" data-p="table">Conjugation tables</button>
+      <button class="vsub" data-p="drill">Practice</button>
+      <button class="vsub" data-p="guide">How it works</button>
+    </div>
+
+    <div class="vpane" id="vpane-table">
+      <div class="panel">
+        <div class="table-controls" style="margin-bottom:0">
+          <div style="flex:1; min-width:160px;">
+            <label class="vlbl">Search verb</label>
+            <input type="text" id="verbSearch" placeholder="french or english…" class="vinput">
+          </div>
+          <div>
+            <label class="vlbl">Show</label>
+            <select id="verbKind" class="vinput">
+              <option value="">All verbs</option>
+              <option value="ess">Essentials</option>
+              <option value="irr">Irregular</option>
+              <option value="er">Regular -er</option>
+              <option value="ir">Regular -ir (finir)</option>
+              <option value="re">Regular -re (vendre)</option>
+              <option value="spell">Spelling changes</option>
+              <option value="etre">Past with être</option>
+              <option value="refl">Reflexive (se …)</option>
+            </select>
+          </div>
+          <div>
+            <label class="vlbl">Up to level <span id="verbLevelVal"></span></label>
+            <input type="range" id="verbLevel" min="0" max="302">
+          </div>
+        </div>
+      </div>
+      <div class="vlayout">
+        <div class="vside">
+          <div class="result-count" id="verbCount"></div>
+          <ul id="verbList"></ul>
+        </div>
+        <div id="verbDetail"></div>
+      </div>
+    </div>
+
+    <div class="vpane" id="vpane-drill" style="display:none">
+      <div class="panel">
+        <div class="controls-grid">
+          <div>
+            <label>Verbs</label>
+            <div class="radio-group" style="flex-direction:column; align-items:flex-start; gap:6px;">
+              <label><input type="radio" name="drillSrc" value="ess" checked> Essentials (40 most common)</label>
+              <label><input type="radio" name="drillSrc" value="lvl"> My vocabulary up to level</label>
+              <label><input type="radio" name="drillSrc" value="irr"> Irregular only, up to level</label>
+              <label><input type="radio" name="drillSrc" value="miss"> Verbs I missed</label>
+            </div>
+            <div class="range-row" style="margin-top:8px;">
+              <input type="range" id="drillLevel" min="0" max="302">
+              <span class="range-val" id="drillLevelVal"></span>
+            </div>
+          </div>
+          <div>
+            <label>Tenses</label>
+            <div id="drillTenses" class="radio-group" style="flex-direction:column; align-items:flex-start; gap:6px;"></div>
+          </div>
+        </div>
+        <div style="margin-top:16px; display:flex; gap:14px; align-items:center; flex-wrap:wrap;">
+          <button class="btn" id="drillStart">Start practice</button>
+          <label class="vcheck"><input type="checkbox" id="drillNoAccents"> Ignore accents</label>
+          <span class="vcheck" id="drillScore"></span>
+        </div>
+      </div>
+      <div id="drillArea"></div>
+    </div>
+
+    <div class="vpane guide" id="vpane-guide" style="display:none">
+      <div class="panel">
+        <h3>1 · The subject pronouns</h3>
+        <table class="gtable">
+          <tr><th></th><th>Singular</th><th>Plural</th></tr>
+          <tr><td>1st</td><td><b>je</b> — I <span class="muted">(j' before a vowel: j'aime)</span></td><td><b>nous</b> — we</td></tr>
+          <tr><td>2nd</td><td><b>tu</b> — you (one friend, family)</td><td><b>vous</b> — you (several people, or polite “you”)</td></tr>
+          <tr><td>3rd</td><td><b>il</b> — he / it (masc. noun)<br><b>elle</b> — she / it (fem. noun)<br><b>on</b> — one / “we” (casual)</td><td><b>ils</b> — they (all men, or any mixed group)<br><b>elles</b> — they (only women / fem. nouns)</td></tr>
+        </table>
+        <p class="tip">A group of 10 women and 1 man is <b>ils</b>. <b>on</b> uses the il/elle form of the verb: <i>on mange</i> = we eat.</p>
+      </div>
+
+      <div class="panel">
+        <h3>2 · In most tenses, gender does <u>not</u> change the verb</h3>
+        <p>The verb changes for <b>person</b> (I / you / he…) and <b>number</b> (one / many), but masculine and feminine use the same form:</p>
+        <table class="gtable compact">
+          <tr><td>il <b>parle</b></td><td>elle <b>parle</b></td><td class="muted">he / she speaks</td></tr>
+          <tr><td>ils <b>parlent</b></td><td>elles <b>parlent</b></td><td class="muted">they speak</td></tr>
+          <tr><td>il <b>a mangé</b></td><td>elle <b>a mangé</b></td><td class="muted">he / she ate (with avoir: no change)</td></tr>
+        </table>
+        <p class="tip">Listening trick: <i>parle, parles, parlent</i> all sound exactly the same. Only <i>parlons</i> and <i>parlez</i> sound different.</p>
+      </div>
+
+      <div class="panel">
+        <h3>3 · Where gender <u>does</u> show: past tense with <i>être</i></h3>
+        <p>In the passé composé, most verbs use <b>avoir</b> (j'ai parlé). About 20 verbs of movement and change of state use <b>être</b>, and then the past participle <b>agrees like an adjective</b>: add <b class="agr">e</b> for feminine and <b class="agr">s</b> for plural.</p>
+        <table class="gtable compact">
+          <tr><td>il est allé</td><td>elle est allé<b class="agr">e</b></td></tr>
+          <tr><td>ils sont allé<b class="agr">s</b></td><td>elles sont allé<b class="agr">es</b></td></tr>
+          <tr><td>je suis allé <span class="muted">(man speaking)</span></td><td>je suis allé<b class="agr">e</b> <span class="muted">(woman speaking)</span></td></tr>
+          <tr><td>nous sommes allé<b class="agr">s</b></td><td>nous sommes allé<b class="agr">es</b> <span class="muted">(only women)</span></td></tr>
+        </table>
+        <p><b>Verbs that take être</b> (the “house of être”): aller · venir · arriver · partir · entrer · sortir · monter · descendre · naître · mourir · rester · tomber · retourner · passer · devenir · revenir · rentrer.</p>
+        <p><b>All reflexive verbs</b> (se lever, s'habiller…) also take être: <i>elle s'est levé<b class="agr">e</b></i>, <i>nous nous sommes habillé<b class="agr">s</b></i>.</p>
+        <p class="tip">The same agreement applies in other compound tenses, but the passé composé is the one you'll meet first.</p>
+      </div>
+
+      <div class="panel">
+        <h3>4 · The three regular patterns (present tense)</h3>
+        <table class="gtable endings">
+          <tr><th></th><th>-er · parler</th><th>-ir · finir</th><th>-re · vendre</th></tr>
+          <tr><td>je</td><td>parl<b class="end">e</b></td><td>fin<b class="end">is</b></td><td>vend<b class="end">s</b></td></tr>
+          <tr><td>tu</td><td>parl<b class="end">es</b></td><td>fin<b class="end">is</b></td><td>vend<b class="end">s</b></td></tr>
+          <tr><td>il / elle / on</td><td>parl<b class="end">e</b></td><td>fin<b class="end">it</b></td><td>vend</td></tr>
+          <tr><td>nous</td><td>parl<b class="end">ons</b></td><td>fin<b class="end">issons</b></td><td>vend<b class="end">ons</b></td></tr>
+          <tr><td>vous</td><td>parl<b class="end">ez</b></td><td>fin<b class="end">issez</b></td><td>vend<b class="end">ez</b></td></tr>
+          <tr><td>ils / elles</td><td>parl<b class="end">ent</b></td><td>fin<b class="end">issent</b></td><td>vend<b class="end">ent</b></td></tr>
+        </table>
+        <p class="tip">About 90% of French verbs end in <b>-er</b> and follow the first column. Most of the verbs you use every day (être, avoir, aller, faire…) are irregular. Learn those by heart.</p>
+      </div>
+
+      <div class="panel">
+        <h3>5 · Other tenses are built from pieces</h3>
+        <table class="gtable compact">
+          <tr><td><b>Imparfait</b></td><td>nous-form minus <i>-ons</i> + ais, ais, ait, ions, iez, aient</td><td class="muted">nous finissons → je finissais</td></tr>
+          <tr><td><b>Futur simple</b></td><td>infinitive + ai, as, a, ons, ez, ont</td><td class="muted">parler → je parlerai</td></tr>
+          <tr><td><b>Conditionnel</b></td><td>future stem + imparfait endings</td><td class="muted">je parlerais</td></tr>
+          <tr><td><b>Futur proche</b></td><td>aller (present) + infinitive</td><td class="muted">je vais parler</td></tr>
+          <tr><td><b>Passé composé</b></td><td>avoir / être (present) + past participle</td><td class="muted">j'ai parlé · je suis venu(e)</td></tr>
         </table>
       </div>
     </div>
@@ -483,6 +695,631 @@ document.querySelectorAll("th[data-sort]").forEach(th=>{
 (async function init(){
   await loadProgress();
   updateHeaderStats();
+})();
+</script>
+<script>
+// ================= VERB CONJUGATION ENGINE =================
+const CJ = (function(){
+  const P6 = s => s.split(" ");
+  // Irregular families. Keys are suffixes (longest match wins) unless marked exact:true.
+  // p: present (6 forms, built by prefix + form), pp: participle, fut: future stem, imp: imparfait stem,
+  // impv: imperative (tu nous vous), aux: "être"
+  const FAM = {
+    "être":   {exact:1, p:"suis es est sommes êtes sont", pp:"été", fut:"ser", imp:"ét", impv:"sois soyons soyez"},
+    "avoir":  {exact:1, p:"ai as a avons avez ont", pp:"eu", fut:"aur", impv:"aie ayons ayez"},
+    "aller":  {exact:1, p:"vais vas va allons allez vont", pp:"allé", fut:"ir", aux:"être", impv:"va allons allez"},
+    "faire":  {p:"fais fais fait faisons faites font", pp:"fait", fut:"fer", impv:"fais faisons faites"},
+    "plaire": {p:"plais plais plaît plaisons plaisez plaisent", pp:"plu"},
+    "prendre":{p:"prends prends prend prenons prenez prennent", pp:"pris"},
+    "venir":  {p:"viens viens vient venons venez viennent", pp:"venu", fut:"viendr"},
+    "tenir":  {p:"tiens tiens tient tenons tenez tiennent", pp:"tenu", fut:"tiendr"},
+    "pouvoir":{exact:1, p:"peux peux peut pouvons pouvez peuvent", pp:"pu", fut:"pourr", impv:"-"},
+    "vouloir":{exact:1, p:"veux veux veut voulons voulez veulent", pp:"voulu", fut:"voudr", impv:"veuille veuillons veuillez"},
+    "devoir": {exact:1, p:"dois dois doit devons devez doivent", pp:"dû", fut:"devr"},
+    "savoir": {exact:1, p:"sais sais sait savons savez savent", pp:"su", fut:"saur", impv:"sache sachons sachez"},
+    "valoir": {exact:1, p:"vaux vaux vaut valons valez valent", pp:"valu", fut:"vaudr"},
+    "falloir":{exact:1, impersonal:1, p:"- - faut - - -", pp:"fallu", fut:"faudr", imp:"fall", impv:"-"},
+    "pleuvoir":{exact:1, impersonal:1, p:"- - pleut - - -", pp:"plu", fut:"pleuvr", imp:"pleuv", impv:"-"},
+    "asseoir":{p:"assieds assieds assied asseyons asseyez asseyent", pp:"assis", fut:"assiér"},
+    "voir":   {p:"vois vois voit voyons voyez voient", pp:"vu", fut:"verr"},
+    "prévoir":{exact:1, p:"prévois prévois prévoit prévoyons prévoyez prévoient", pp:"prévu", fut:"prévoir"},
+    "cevoir": {p:"çois çois çoit cevons cevez çoivent", pp:"çu", fut:"cevr", stemCut:"cevoir"},
+    "dire":   {p:"dis dis dit disons dites disent", pp:"dit", impv:"dis disons dites"},
+    "prédire":{exact:1, p:"prédis prédis prédit prédisons prédisez prédisent", pp:"prédit"},
+    "lire":   {p:"lis lis lit lisons lisez lisent", pp:"lu"},
+    "crire":  {p:"cris cris crit crivons crivez crivent", pp:"crit", stemCut:"crire"},
+    "rire":   {p:"ris ris rit rions riez rient", pp:"ri"},
+    "suffire":{p:"suffis suffis suffit suffisons suffisez suffisent", pp:"suffi"},
+    "uire":   {p:"uis uis uit uisons uisez uisent", pp:"uit", stemCut:"uire"},
+    "mettre": {p:"mets mets met mettons mettez mettent", pp:"mis"},
+    "battre": {p:"bats bats bat battons battez battent", pp:"battu"},
+    "indre":  {p:"ins ins int ignons ignez ignent", pp:"int", stemCut:"indre"},
+    "boire":  {p:"bois bois boit buvons buvez boivent", pp:"bu"},
+    "croire": {p:"crois crois croit croyons croyez croient", pp:"cru"},
+    "vivre":  {p:"vis vis vit vivons vivez vivent", pp:"vécu"},
+    "suivre": {p:"suis suis suit suivons suivez suivent", pp:"suivi"},
+    "aître":  {p:"ais ais aît aissons aissez aissent", pp:"u", stemCut:"aître"},
+    "naître": {exact:1, p:"nais nais naît naissons naissez naissent", pp:"né", aux:"être"},
+    "clure":  {p:"clus clus clut cluons cluez cluent", pp:"clu", stemCut:"clure"},
+    "inclure":{exact:1, p:"inclus inclus inclut incluons incluez incluent", pp:"inclus"},
+    "soudre": {p:"sous sous sout solvons solvez solvent", pp:"solu", stemCut:"soudre"},
+    "coudre": {p:"couds couds coud cousons cousez cousent", pp:"cousu"},
+    "vaincre":{p:"vaincs vaincs vainc vainquons vainquez vainquent", pp:"vaincu"},
+    "courir": {p:"cours cours court courons courez courent", pp:"couru", fut:"courr"},
+    "mourir": {p:"meurs meurs meurt mourons mourez meurent", pp:"mort", fut:"mourr", aux:"être"},
+    "quérir": {p:"quiers quiers quiert quérons quérez quièrent", pp:"quis", fut:"querr"},
+    "bouillir":{p:"bous bous bout bouillons bouillez bouillent", pp:"bouilli"},
+    "fuir":   {p:"fuis fuis fuit fuyons fuyez fuient", pp:"fui"},
+    "cueillir":{p:"cueille cueilles cueille cueillons cueillez cueillent", pp:"cueilli", fut:"cueiller", erImpv:1},
+    "vrir":   {p:"vre vres vre vrons vrez vrent", pp:"vert", stemCut:"vrir", erImpv:1},
+    "frir":   {p:"fre fres fre frons frez frent", pp:"fert", stemCut:"frir", erImpv:1},
+  };
+  // -ir verbs conjugated like partir (drop consonant in singular)
+  const SHORT_IR = new Set(["partir","repartir","sortir","dormir","endormir","rendormir","mentir","sentir","ressentir","consentir","servir","desservir","enfuir"]);
+  // Verbs that take être in compound tenses
+  const ETRE = new Set(["aller","venir","devenir","revenir","intervenir","parvenir","survenir","arriver","partir","repartir","sortir",
+    "entrer","rentrer","rester","tomber","retomber","naître","mourir","décéder","monter","remonter","descendre","redescendre",
+    "retourner","passer","repasser","apparaître","provenir"]);
+  // être verbs that switch to avoir when they have a direct object
+  const DUAL = new Set(["monter","remonter","descendre","redescendre","sortir","rentrer","retourner","passer","repasser"]);
+  const DOUBLE = new Set(["appeler","rappeler","jeter","rejeter","renouveler","épeler","ficeler","projeter","interpeler"]);
+  const H_ASPIRE = new Set(["hurler","hacher","heurter","hisser","huer","haïr","hanter","harceler","hennir","hausser","hâter","hocher","honnir"]);
+
+  const VOWEL = /^[aeiouyàâäéèêëîïôöûüœæ]/i;
+  const famKeys = Object.keys(FAM).sort((a,b)=>b.length-a.length);
+
+  function findFam(inf){
+    if(FAM[inf]) return {key:inf, f:FAM[inf]};
+    for(const k of famKeys){
+      const f = FAM[k];
+      if(f.exact) continue;
+      if(inf.endsWith(k)) return {key:k, f};
+    }
+    return null;
+  }
+
+  function parse(raw){
+    let s = raw.trim().toLowerCase().replace(/’/g,"'");
+    let refl = false;
+    if(s.startsWith("se ")){ refl = true; s = s.slice(3); }
+    else if(s.startsWith("s'")){ refl = true; s = s.slice(2); }
+    return {inf:s, refl};
+  }
+
+  // Build the core verb model: present[6], pp, futStem, impStem, impv[3], aux, group
+  function build(raw){
+    const {inf, refl} = parse(raw);
+    if(!/^[a-zàâçéèêëîïôûüœ-]+$/.test(inf)) return null;
+    let m = {inf, refl, raw, notes:[]};
+    const fam = findFam(inf);
+    if(fam){
+      const f = fam.f;
+      let prefix;
+      if(f.stemCut) prefix = inf.slice(0, inf.length - f.stemCut.length);
+      else prefix = inf.slice(0, inf.length - fam.key.length);
+      if(f.stemCut){
+        // forms are suffix-relative
+        m.present = P6(f.p).map(x => x==="-" ? null : prefix + x);
+        m.pp = prefix + f.pp;
+        m.fut = f.fut ? prefix + f.fut : prefix + inf.slice(prefix.length).replace(/e$/,"");
+        if(fam.key === "cevoir") m.fut = prefix + "cevr";
+      } else {
+        m.present = P6(f.p).map(x => x==="-" ? null : prefix + x);
+        m.pp = prefix + f.pp;
+        m.fut = prefix + (f.fut || fam.key.replace(/e$/,""));
+      }
+      if(f.exact && !f.fut) m.fut = inf.replace(/e$/,"");
+      m.imp = f.imp ? prefix + f.imp : null;
+      if(f.impv) m.impv = f.impv === "-" ? null : P6(f.impv).map(x=>prefix+x);
+      m.erImpv = !!f.erImpv;
+      m.impersonal = !!f.impersonal;
+      m.group = 3;
+      if(f.aux) m.aux = f.aux;
+    } else if(SHORT_IR.has(inf)){
+      const st = inf.slice(0,-2), sg = st.slice(0,-1);
+      m.present = [sg+"s", sg+"s", sg+"t", st+"ons", st+"ez", st+"ent"];
+      m.pp = st + "i"; m.fut = inf; m.group = 3;
+    } else if(inf.endsWith("er")){
+      return buildEr(m);
+    } else if(inf.endsWith("ir") && !inf.endsWith("oir")){
+      const st = inf.slice(0,-2);
+      m.present = [st+"is", st+"is", st+"it", st+"issons", st+"issez", st+"issent"];
+      m.pp = st + "i"; m.fut = inf; m.group = 2;
+    } else if(/(d|p)re$/.test(inf)){
+      const st = inf.slice(0,-2);
+      m.present = [st+"s", st+"s", st+(st.endsWith("d")?"":"t"), st+"ons", st+"ez", st+"ent"];
+      m.pp = st + "u"; m.fut = st + "r"; m.group = 3;
+    } else {
+      return null;
+    }
+    finish(m);
+    return m;
+  }
+
+  function buildEr(m){
+    const inf = m.inf;
+    let X = inf.slice(0,-2);
+    m.group = 1;
+    let muteStem = X, futStem = inf;
+    if(DOUBLE.has(inf)){
+      muteStem = X + X.slice(-1); futStem = muteStem + "er";
+      m.notes.push("Doubles the consonant before a silent e: " + muteStem + "e.");
+    } else if(/e[bcdfghjklmnpqrstvz]$/.test(X) && !/[aeiouéè]e[bcdfghjklmnpqrstvz]$/.test(X)){
+      muteStem = X.replace(/e([bcdfghjklmnpqrstvz])$/, "è$1"); futStem = muteStem + "er";
+      m.notes.push("e → è before a silent ending: " + muteStem + "e.");
+    } else if(/é[bcdfghjklmnpqrstvz]+$/.test(X)){
+      muteStem = X.replace(/é([bcdfghjklmnpqrstvz]+)$/, "è$1");
+      m.notes.push("é → è in je, tu, il/elle, ils/elles: " + muteStem + "e.");
+    } else if(/[ou]y$/.test(X)){
+      muteStem = X.slice(0,-1) + "i"; futStem = muteStem + "er";
+      m.notes.push("y → i before a silent e: " + muteStem + "e.");
+    } else if(/ay$/.test(X)){
+      muteStem = X.slice(0,-1) + "i"; futStem = muteStem + "er";
+      m.alt = true; // paie / paye both accepted
+      m.notes.push("y → i before a silent e (" + muteStem + "e); " + X + "e is also correct.");
+    }
+    if(inf === "envoyer" || inf === "renvoyer") futStem = X.slice(0,-3) + "verr", m.notes.push("Irregular future: " + futStem.replace(/r$/,"") + "rai.");
+    let nousStem = X;
+    if(X.endsWith("c")){ nousStem = X.slice(0,-1)+"ç"; m.notes.push("c → ç before a/o: nous " + nousStem + "ons."); }
+    if(X.endsWith("g")){ nousStem = X + "e"; m.notes.push("g → ge before a/o: nous " + nousStem + "ons."); }
+    m.present = [muteStem+"e", muteStem+"es", muteStem+"e", nousStem+"ons", X+"ez", muteStem+"ent"];
+    m.pp = X + "é";
+    m.fut = futStem; // future stem = infinitive (with spelling change)
+    m.erImpv = true;
+    finish(m);
+    return m;
+  }
+
+  function finish(m){
+    if(!m.aux) m.aux = (ETRE.has(m.inf) || m.refl) ? "être" : "avoir";
+    if(m.refl) m.aux = "être";
+    m.dual = DUAL.has(m.inf) && !m.refl;
+    if(!m.imp){
+      const n = m.present[3];
+      m.imp = n ? n.replace(/ons$/,"") : null;
+    }
+    if(!m.impv && !m.impersonal){
+      const tu = m.erImpv ? m.present[1].replace(/s$/,"") : m.present[1];
+      m.impv = [tu, m.present[3], m.present[4]];
+    }
+    m.hAspire = H_ASPIRE.has(m.inf);
+  }
+
+  // ---------- assembling forms with pronouns ----------
+  const SUBJ = ["je","tu","il","elle","on","nous","vous","ils","elles"];
+  const PERSON = {je:0,tu:1,il:2,elle:2,on:2,nous:3,vous:4,ils:5,elles:5};
+  const REFL = ["me","te","se","nous","vous","se"];
+  const GENDER = {il:"m",elle:"f",on:"m",ils:"m",elles:"f"};
+  const PLURAL = {nous:1,vous:1,ils:1,elles:1};
+
+  function startsVowel(word, m, isVerbItself){
+    if(VOWEL.test(word)) return true;
+    if(word[0]==="h") return !(isVerbItself && m.hAspire);
+    return false;
+  }
+  function elide(pron, next, m, nextIsVerb){
+    if(["je","me","te","se"].includes(pron) && startsVowel(next, m, nextIsVerb)) return pron.slice(0,-1)+"'";
+    return pron + " ";
+  }
+  function joinWords(parts){ // parts: [{w, verb}] ; elide subject/reflexive when needed
+    let out = "";
+    for(let i=0;i<parts.length;i++){
+      const p = parts[i];
+      if(i === parts.length-1){ out += p.w; break; }
+      const nx = parts[i+1];
+      if(p.elidable) out += elide(p.w, nx.w, p.m, nx.isVerb);
+      else out += p.w + " ";
+    }
+    return out;
+  }
+
+  const IMP_END = ["ais","ais","ait","ions","iez","aient"];
+  const FUT_END = ["ai","as","a","ons","ez","ont"];
+  function impForm(stem, i){
+    let e = IMP_END[i];
+    let s = stem;
+    if(e[0]==="i"){ if(s.endsWith("ge")) s = s.slice(0,-1); else if(s.endsWith("ç")) s = s.slice(0,-1)+"c"; }
+    return s + e;
+  }
+
+  const AVOIR = build("avoir"), ETRE_M = build("être"), ALLER = build("aller");
+
+  // agreement of past participle: g = "m"|"f", pl = bool
+  function agree(pp, g, pl){
+    let s = pp;
+    if(g === "f") s += "e";
+    if(pl && !(g==="m" && /[sx]$/.test(pp))) s += "s";
+    return s;
+  }
+
+  const TENSES = [
+    {id:"pres", name:"Présent", en:"present — I speak / I am speaking"},
+    {id:"pc",   name:"Passé composé", en:"past — I spoke / I have spoken"},
+    {id:"imp",  name:"Imparfait", en:"past ongoing — I was speaking / I used to speak"},
+    {id:"fp",   name:"Futur proche", en:"near future — I'm going to speak"},
+    {id:"fut",  name:"Futur simple", en:"future — I will speak"},
+    {id:"cond", name:"Conditionnel", en:"conditional — I would speak"},
+    {id:"impv", name:"Impératif", en:"command — speak!"},
+  ];
+
+  // returns {text, verbPart, agrees:bool} for a subject & gender/number
+  // g: "m"|"f" ; pl: bool (only used for je/tu/nous/vous/on where ambiguous)
+  function form(m, tense, subj, g, pl){
+    const i = PERSON[subj];
+    if(GENDER[subj]) g = GENDER[subj];
+    if(subj in PLURAL) pl = true; else if(subj!=="on") pl = false;
+    if(m.impersonal && i !== 2) return null;
+    if(m.impersonal && subj !== "il") return null;
+    const rp = m.refl ? REFL[i] : null;
+    const verbWord = (w)=>({w, isVerb:true, m});
+    const parts = [{w:subj, elidable:true, m}];
+    let agrees = false, word = null;
+    if(tense === "pres" || tense === "imp" || tense === "fut" || tense === "cond"){
+      let v;
+      if(tense==="pres") v = m.present[i];
+      else if(tense==="imp") v = impForm(m.imp, i);
+      else if(tense==="fut") v = m.fut + FUT_END[i];
+      else v = impForm(m.fut, i);
+      if(!v) return null;
+      word = v;
+      if(rp) parts.push({w:rp, elidable:true, m, isVerb:false});
+      parts.push(verbWord(v));
+    } else if(tense === "pc"){
+      const auxM = m.aux === "être" ? ETRE_M : AVOIR;
+      if(rp) parts.push({w:rp, elidable:true, m});
+      parts.push({w:auxM.present[i], m:auxM, isVerb:true});
+      let pp = m.pp;
+      if(m.aux === "être"){ pp = agree(m.pp, g, pl); agrees = true; }
+      parts.push({w:pp, m});
+      word = pp;
+    } else if(tense === "fp"){
+      parts.push({w:ALLER.present[i], m:ALLER, isVerb:true});
+      if(rp) parts.push({w:rp, elidable:true, m});
+      parts.push(verbWord(m.inf));
+      word = m.inf;
+      // m.refl: e.g. "je vais me lever"; elision handled (me + habiller -> m'habiller)
+    } else if(tense === "impv"){
+      if(!m.impv) return null;
+      const k = {tu:0, nous:1, vous:2}[subj];
+      if(k === undefined) return null;
+      let v = m.impv[k];
+      if(m.refl) v += "-" + (["toi","nous","vous"][k]);
+      return {text:v, verbPart:v, agrees:false, word:m.impv[k]};
+    }
+    const text = joinWords(parts);
+    // verbPart: everything after the subject pronoun
+    const verbPart = text.replace(/^(je |j'|tu |il |elle |on |nous |vous |ils |elles )/, "");
+    return {text, verbPart, agrees, word};
+  }
+
+  return {build, form, TENSES, SUBJ, PERSON, agree, ETRE};
+})();
+
+// ================= VERBS TAB =================
+(function(){
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+  // Words Duolingo tags as verbs but that are really nouns/adjectives/adverbs
+  const NOT_VERBS = new Set(("éclair super quartier bonsoir métier cahier cher hiver banquier léger premier dernier évier février janvier fier "+
+    "passager hier boulanger panier pourboire policier pompier escalier souvenir clavier calendrier maître collier fromager infirmier "+
+    "plaisir dossier cuisinier pâtissier master fichier boucher jardinier millier étranger avenir amer désordre foudre cadre barbier "+
+    "familier poudre officier ordre grenier plombier oreiller cancer gendre immobilier cerisier olivier poirier pommier potager verger "+
+    "meurtrier exemplaire moindre sorcier particulier écolier berger chantier chevalier chemisier couturier casanier désir sommelier "+
+    "sanglier coriandre poissonnier affaire prisonnier atelier loisir").split(" "));
+
+  // The most common verbs — always available, even if not in the vocabulary yet
+  const ESSENTIALS = [
+    ["être","to be"],["avoir","to have"],["aller","to go"],["faire","to do, to make"],["pouvoir","can, to be able to"],
+    ["vouloir","to want"],["devoir","must, to have to"],["savoir","to know (a fact)"],["venir","to come"],["prendre","to take"],
+    ["dire","to say, to tell"],["voir","to see"],["mettre","to put"],["parler","to speak"],["manger","to eat"],["aimer","to like, to love"],
+    ["habiter","to live (somewhere)"],["finir","to finish"],["choisir","to choose"],["partir","to leave"],["sortir","to go out"],
+    ["dormir","to sleep"],["boire","to drink"],["lire","to read"],["écrire","to write"],["connaître","to know (a person/place)"],
+    ["croire","to believe"],["attendre","to wait for"],["vendre","to sell"],["comprendre","to understand"],["arriver","to arrive"],
+    ["rester","to stay"],["se lever","to get up"],["s'appeler","to be called"],["s'habiller","to get dressed"],["acheter","to buy"],
+    ["appeler","to call"],["préférer","to prefer"],["payer","to pay"],["commencer","to begin"],
+  ];
+  const ESS_SET = new Set(ESSENTIALS.map(e=>e[0]));
+
+  function cleanGloss(en){
+    const alts = en.split(/,\s*/).map(a=>a.replace(/^\(to\)\s*/,"to ").trim()).filter(Boolean);
+    const to = alts.filter(a=>/^to /.test(a));
+    const pick = (to.length ? to : alts).filter((a,i,arr)=>arr.indexOf(a)===i).slice(0,3);
+    return pick.join(", ");
+  }
+
+  // ---------- build verb list ----------
+  const VERBS = new Map(); // key: fr -> {fr, en, level, m}
+  const isTo = x => x.en.split(/,\s*/).some(a=>/^\(?to\)? /.test(a));
+  for(const x of VOCAB_DATA){
+    if(!(x.type === "verb" || isTo(x))) continue;
+    if(NOT_VERBS.has(x.fr)) continue;
+    const m = CJ.build(x.fr);
+    if(!m) continue;
+    const prev = VERBS.get(x.fr);
+    if(prev && prev.level <= x.level) continue;
+    VERBS.set(x.fr, {fr:x.fr, en:cleanGloss(x.en), level:x.level, m});
+  }
+  for(const [fr,en] of ESSENTIALS){
+    const v = VERBS.get(fr);
+    if(v){ v.essential = true; v.en = en; }
+    else { const m = CJ.build(fr); if(m) VERBS.set(fr, {fr, en, level:0, m, essential:true}); }
+  }
+  const VERB_LIST = [...VERBS.values()].sort((a,b)=>a.level-b.level || a.fr.localeCompare(b.fr,"fr"));
+  const VMAX = Math.max(...VERB_LIST.map(v=>v.level));
+
+  function groupLabel(v){
+    const m = v.m;
+    if(m.group === 1) return "-er verb (regular)";
+    if(m.group === 2) return "-ir verb (like finir)";
+    if(/(d|p)re$/.test(m.inf) && !/(prendre|indre|soudre|coudre)$/.test(m.inf)) return "-re verb (like vendre)";
+    return "irregular";
+  }
+  const isIrregular = v => groupLabel(v) === "irregular";
+  const hasSpelling = v => v.m.notes.length > 0;
+
+  // ---------- rendering helpers ----------
+  const PRON_EN = {je:"I", tu:"you", il:"he / it", elle:"she / it", on:"one / we", nous:"we", vous:"you (pl./formal)", ils:"they ♂ / mixed", elles:"they ♀"};
+
+  function commonPrefix(words){
+    const w = words.filter(Boolean);
+    if(!w.length) return "";
+    let p = w[0];
+    for(const x of w) while(!x.startsWith(p)) p = p.slice(0,-1);
+    return p;
+  }
+  // Highlight the ending of `word` inside `text` (ending = word minus stem)
+  function highlight(text, word, stem, cls){
+    if(!word) return esc(text);
+    const idx = text.lastIndexOf(word);
+    if(idx < 0) return esc(text);
+    const st = word.startsWith(stem) ? stem : "";
+    return esc(text.slice(0, idx)) + esc(st) + `<b class="${cls||"end"}">${esc(word.slice(st.length))}</b>` + esc(text.slice(idx+word.length));
+  }
+  function agreeHTML(text, pp, agreed){
+    const extra = agreed.slice(pp.length);
+    const idx = text.lastIndexOf(agreed);
+    return esc(text.slice(0, idx)) + esc(pp) + (extra ? `<b class="agr">${esc(extra)}</b>` : "") + esc(text.slice(idx+agreed.length));
+  }
+
+  function tenseCard(v, t){
+    const m = v.m;
+    const rows = [];
+    if(t.id === "impv"){
+      const subs = ["tu","nous","vous"];
+      const words = subs.map(s => { const f = CJ.form(m,"impv",s); return f && f.word; });
+      if(!words[0]) return "";
+      const stem = commonPrefix(words);
+      subs.forEach((s,i)=>{
+        const f = CJ.form(m,"impv",s);
+        rows.push(`<tr><td class="pr">(${s})</td><td>${highlight(f.text, f.word, stem)}</td></tr>`);
+      });
+    } else {
+      const words = ["je","tu","il","nous","vous","ils"].map(s=>{ const f = CJ.form(m,t.id,s,"m",false); return f && f.word; });
+      const stem = (t.id === "pc" || t.id === "fp") ? null : commonPrefix(words);
+      for(const s of CJ.SUBJ){
+        let cell;
+        const fm = CJ.form(m, t.id, s, "m", false);
+        if(!fm) continue;
+        if(t.id === "pc" && fm.agrees){
+          const amb = (s==="je"||s==="tu"||s==="nous"||s==="vous");
+          const pl = !!{nous:1,vous:1,ils:1,elles:1}[s];
+          if(amb){
+            // masculine form, then the feminine participle with its ending highlighted
+            const fpp = CJ.agree(m.pp,"f",pl);
+            cell = agreeHTML(fm.text, m.pp, CJ.agree(m.pp,"m",pl)) + ` <span class="slash">/</span> ${esc(m.pp)}<b class="agr">${esc(fpp.slice(m.pp.length))}</b>`;
+          } else {
+            const g = {elle:"f",elles:"f"}[s] || "m";
+            cell = agreeHTML(fm.text, m.pp, CJ.agree(m.pp, g, pl));
+          }
+        } else if(stem !== null){
+          cell = highlight(fm.text, fm.word, stem);
+        } else cell = esc(fm.text);
+        rows.push(`<tr class="${s==="on"?"on-row":""}"><td class="pr" title="${esc(PRON_EN[s])}">${s}</td><td>${cell}</td></tr>`);
+      }
+    }
+    return `<div class="tcard"><div class="tname">${t.name}</div><div class="ten">${esc(t.en)}</div><table class="conj">${rows.join("")}</table></div>`;
+  }
+
+  function renderVerb(fr){
+    const v = VERBS.get(fr);
+    const box = $("verbDetail");
+    if(!v){ box.innerHTML = '<div class="empty-msg">Pick a verb from the list.</div>'; return; }
+    const m = v.m;
+    document.querySelectorAll("#verbList li").forEach(li=>li.classList.toggle("sel", li.dataset.fr === fr));
+    const chips = [
+      `<span class="chip">${groupLabel(v)}</span>`,
+      `<span class="chip ${m.aux==="être"?"chip-etre":""}">past with ${m.aux}${m.dual?" (or avoir + object)":""}</span>`,
+      m.refl ? `<span class="chip chip-etre">reflexive</span>` : "",
+      v.level ? `<span class="chip chip-lv">Lv ${v.level}</span>` : `<span class="chip chip-lv">essential</span>`,
+    ].join("");
+    let agreeBox = "";
+    if(m.aux === "être"){
+      agreeBox = `<div class="agree-strip"><span class="lbl">Past participle agrees with the subject:</span>
+        <span><i>♂</i> ${esc(m.pp)}</span><span><i>♀</i> ${esc(m.pp)}<b class="agr">${esc(CJ.agree(m.pp,"f",false).slice(m.pp.length))}</b></span>
+        <span><i>♂♂</i> ${esc(m.pp)}<b class="agr">${esc(CJ.agree(m.pp,"m",true).slice(m.pp.length))}</b></span>
+        <span><i>♀♀</i> ${esc(m.pp)}<b class="agr">${esc(CJ.agree(m.pp,"f",true).slice(m.pp.length))}</b></span></div>`;
+    } else {
+      agreeBox = `<div class="agree-strip"><span class="lbl">Past participle:</span> <span>${esc(m.pp)}</span>
+        <span class="muted">— with <i>avoir</i> it does not change: il a ${esc(m.pp)} · elle a ${esc(m.pp)} · elles ont ${esc(m.pp)}</span></div>`;
+    }
+    const notes = [...m.notes];
+    if(m.dual) notes.push(`With a direct object it uses avoir: “j'ai ${m.pp} …” (e.g. j'ai monté les valises) — then no agreement.`);
+    if(m.impersonal) notes.push("Impersonal verb — only used with il (“it”).");
+    box.innerHTML = `
+      <div class="vhead"><div><div class="vinf">${esc(v.fr)}</div><div class="ven">${esc(v.en)}</div></div><div class="chips">${chips}</div></div>
+      ${agreeBox}
+      ${notes.length ? `<ul class="vnotes">${notes.map(n=>`<li>${esc(n)}</li>`).join("")}</ul>` : ""}
+      <div class="tgrid">${CJ.TENSES.map(t=>tenseCard(v,t)).join("")}</div>
+      <div class="legend"><b class="end">ending</b> changes with the person · <b class="agr">e / s</b> = agreement for feminine / plural · hover a pronoun for its meaning</div>`;
+  }
+
+  // ---------- list ----------
+  let currentVerb = "être";
+  function renderList(){
+    const q = $("verbSearch").value.trim().toLowerCase();
+    const lvl = parseInt($("verbLevel").value,10);
+    const kind = $("verbKind").value;
+    let rows = VERB_LIST.filter(v => v.level <= lvl);
+    if(kind === "ess") rows = rows.filter(v=>v.essential);
+    else if(kind === "irr") rows = rows.filter(isIrregular);
+    else if(kind === "er") rows = rows.filter(v=>v.m.group===1);
+    else if(kind === "ir") rows = rows.filter(v=>v.m.group===2);
+    else if(kind === "re") rows = rows.filter(v=>groupLabel(v).startsWith("-re"));
+    else if(kind === "etre") rows = rows.filter(v=>v.m.aux==="être");
+    else if(kind === "refl") rows = rows.filter(v=>v.m.refl);
+    else if(kind === "spell") rows = rows.filter(hasSpelling);
+    if(q) rows = rows.filter(v => v.fr.includes(q) || v.en.toLowerCase().includes(q));
+    $("verbCount").textContent = `${rows.length} verbs`;
+    $("verbList").innerHTML = rows.map(v=>`<li data-fr="${esc(v.fr)}" class="${v.fr===currentVerb?"sel":""}"><span class="lf">${esc(v.fr)}</span><span class="le">${esc(v.en)}</span></li>`).join("");
+  }
+  $("verbList").addEventListener("click", e=>{
+    const li = e.target.closest("li"); if(!li) return;
+    currentVerb = li.dataset.fr; renderVerb(currentVerb);
+    if(window.innerWidth < 760) $("verbDetail").scrollIntoView({behavior:"smooth"});
+  });
+  $("verbLevel").max = VMAX; $("verbLevel").value = VMAX; $("verbLevelVal").textContent = VMAX;
+  $("verbLevel").addEventListener("input", e=>{ $("verbLevelVal").textContent = e.target.value; renderList(); });
+  ["verbSearch","verbKind"].forEach(id => $(id).addEventListener("input", renderList));
+
+  // ---------- sub-tabs ----------
+  document.querySelectorAll(".vsub").forEach(b=>b.addEventListener("click", ()=>{
+    document.querySelectorAll(".vsub").forEach(x=>x.classList.toggle("active", x===b));
+    document.querySelectorAll(".vpane").forEach(p=>p.style.display = p.id === "vpane-"+b.dataset.p ? "" : "none");
+    if(b.dataset.p === "drill" && !drill.cur) $("drillStart").focus();
+  }));
+
+  // ---------- drill ----------
+  const VP_KEY = "verbProgress";
+  let vprog = {};
+  (async ()=>{ try{ if(window.storage){ const r = await window.storage.get(VP_KEY,false); if(r && r.value) vprog = JSON.parse(r.value);} }catch(e){} })();
+  const saveV = ()=>{ try{ window.storage && window.storage.set(VP_KEY, JSON.stringify(vprog), false).catch(()=>{}); }catch(e){} };
+
+  $("drillTenses").innerHTML = CJ.TENSES.map(t=>`<label><input type="checkbox" value="${t.id}" ${t.id==="pres"||t.id==="pc"?"checked":""}> ${t.name}</label>`).join("");
+  $("drillLevel").max = VMAX; $("drillLevel").value = Math.min(VMAX, 60); $("drillLevelVal").textContent = $("drillLevel").value;
+  $("drillLevel").addEventListener("input", e=>$("drillLevelVal").textContent = e.target.value);
+
+  const drill = {pool:[], tenses:[], cur:null, answered:false, right:0, total:0, streak:0};
+
+  function norm(s, noAcc){
+    s = s.toLowerCase().replace(/[’`´]/g,"'").replace(/\s+/g," ").replace(/[!.?]+$/,"").trim();
+    s = s.replace(/\s*'\s*/g,"'").replace(/\s*-\s*/g,"-");
+    if(noAcc) s = s.normalize("NFD").replace(/[̀-ͯ]/g,"");
+    return s;
+  }
+  const SUBJ_RE = /^(je |j'|tu |il |elle |on |nous |vous |ils |elles )/;
+
+  function pickWeighted(arr, wfn){
+    const ws = arr.map(wfn); const tot = ws.reduce((a,b)=>a+b,0);
+    let r = Math.random()*tot;
+    for(let i=0;i<arr.length;i++){ r -= ws[i]; if(r<=0) return arr[i]; }
+    return arr[arr.length-1];
+  }
+
+  function nextQ(){
+    for(let tries=0; tries<50; tries++){
+      const v = pickWeighted(drill.pool, v=>{ const p = vprog[v.fr]; return 1 + (p ? p.miss*3 : 0); });
+      const t = drill.tenses[Math.floor(Math.random()*drill.tenses.length)];
+      const subs = t === "impv" ? ["tu","nous","vous"] : ["je","tu","il","elle","nous","vous","ils","elles"];
+      const s = subs[Math.floor(Math.random()*subs.length)];
+      const g = Math.random() < .5 ? "m" : "f";
+      const pl = !!{nous:1,vous:1,ils:1,elles:1}[s];
+      const f = CJ.form(v.m, t, s, g, pl);
+      if(!f) continue;
+      drill.cur = {v, t, s, g, f};
+      drill.answered = false;
+      renderQ();
+      return;
+    }
+    $("drillArea").innerHTML = '<div class="empty-msg">No questions possible with these settings.</div>';
+  }
+
+  function renderQ(){
+    const {v, t, s, g, f} = drill.cur;
+    const tense = CJ.TENSES.find(x=>x.id===t);
+    let who = t === "impv" ? `(${s})` : s;
+    let tag = PRON_EN[s];
+    if(f.agrees && (s==="je"||s==="tu"||s==="nous"||s==="vous")){
+      const pl = s==="nous"||s==="vous";
+      tag += g==="f" ? (pl ? " — all women ♀♀" : " — a woman ♀") : (pl ? " — men / mixed ♂♂" : " — a man ♂");
+    }
+    $("drillArea").innerHTML = `
+      <div class="dq">
+        <div class="dtense">${tense.name} <span>· ${esc(tense.en)}</span></div>
+        <div class="dverb">${esc(v.fr)} <span>— ${esc(v.en)}</span></div>
+        <div class="dprompt"><span class="dwho">${esc(who)}</span> <span class="dtag">${esc(tag)}</span></div>
+        <input type="text" id="drillInput" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="type the verb form…">
+        <div class="daccents">${["é","è","ê","à","â","ç","î","ï","ô","û","ë","œ"].map(c=>`<button type="button" data-c="${c}">${c}</button>`).join("")}</div>
+        <div id="drillFeedback" class="dfb"></div>
+        <div class="dbtns"><button class="btn" id="drillCheck">Check</button> <button class="btn ghost" id="drillSkip">Skip</button></div>
+      </div>`;
+    const inp = $("drillInput");
+    inp.focus();
+    inp.addEventListener("keydown", e=>{ if(e.key==="Enter"){ e.preventDefault(); drill.answered ? nextQ() : check(); } });
+    $("drillCheck").addEventListener("click", ()=> drill.answered ? nextQ() : check());
+    $("drillSkip").addEventListener("click", nextQ);
+    document.querySelectorAll(".daccents button").forEach(b=>b.addEventListener("click", ()=>{
+      const st = inp.selectionStart, en = inp.selectionEnd;
+      inp.value = inp.value.slice(0,st) + b.dataset.c + inp.value.slice(en);
+      inp.focus(); inp.setSelectionRange(st+1, st+1);
+    }));
+  }
+
+  function acceptable(){
+    const {v, t, s, f} = drill.cur;
+    const out = new Set([f.verbPart, f.text]);
+    if(s === "on" && f.agrees){
+      for(const g of ["m","f"]) for(const pl of [false,true]){ const x = CJ.form(v.m,t,s,g,pl); out.add(x.verbPart); }
+    }
+    if(/ayer$/.test(v.m.inf)) for(const x of [...out]) out.add(x.replace(/ai(e)/, "ay$1"));
+    return [...out];
+  }
+
+  function check(){
+    const {v, f} = drill.cur;
+    const noAcc = $("drillNoAccents").checked;
+    const raw = $("drillInput").value;
+    if(!raw.trim()) return;
+    let ans = norm(raw, noAcc);
+    const opts = acceptable().map(a=>norm(a, noAcc));
+    const ok = opts.includes(ans) || opts.includes(ans.replace(SUBJ_RE,""));
+    const accentOnly = !ok && !noAcc && acceptable().map(a=>norm(a,true)).some(a=> a===norm(raw,true) || a===norm(raw,true).replace(SUBJ_RE,""));
+    drill.answered = true; drill.total++;
+    const p = vprog[v.fr] || (vprog[v.fr] = {seen:0, miss:0});
+    p.seen++;
+    if(ok){ drill.right++; drill.streak++; p.miss = Math.max(0, p.miss-1); }
+    else { drill.streak = 0; p.miss++; }
+    saveV();
+    const full = esc(f.text);
+    $("drillFeedback").innerHTML = ok
+      ? `<div class="ok">✓ Correct — <b>${full}</b></div>`
+      : `<div class="bad">✗ ${accentOnly ? "Almost — check the accents." : "Not quite."} Correct: <b>${full}</b></div>`;
+    $("drillInput").readOnly = true;
+    $("drillCheck").textContent = "Next →";
+    $("drillScore").textContent = `${drill.right} / ${drill.total} correct · streak ${drill.streak}`;
+  }
+
+  $("drillStart").addEventListener("click", ()=>{
+    const tenses = [...document.querySelectorAll("#drillTenses input:checked")].map(i=>i.value);
+    const src = document.querySelector('input[name="drillSrc"]:checked').value;
+    const lvl = parseInt($("drillLevel").value,10);
+    let pool;
+    if(src === "ess") pool = VERB_LIST.filter(v=>v.essential);
+    else if(src === "lvl") pool = VERB_LIST.filter(v=>v.level<=lvl);
+    else if(src === "irr") pool = VERB_LIST.filter(v=>v.level<=lvl && isIrregular(v));
+    else pool = VERB_LIST.filter(v=>vprog[v.fr] && vprog[v.fr].miss>0);
+    if(!tenses.length){ $("drillArea").innerHTML = '<div class="empty-msg">Pick at least one tense.</div>'; return; }
+    if(!pool.length){ $("drillArea").innerHTML = '<div class="empty-msg">No verbs match — try a higher level or another verb set.</div>'; return; }
+    Object.assign(drill, {pool, tenses, right:0, total:0, streak:0});
+    $("drillScore").textContent = `${pool.length} verbs in this session`;
+    nextQ();
+  });
+  $("drillArea").innerHTML = '<div class="empty-msg">Choose verbs and tenses, then press “Start practice”.<br>Type just the verb (e.g. <i>sommes allées</i>) — adding the pronoun is fine too.</div>';
+
+  // ---------- init ----------
+  renderList();
+  renderVerb(currentVerb);
+  window.showVerb = fr => { currentVerb = fr; renderList(); renderVerb(fr); };
 })();
 </script>
 </body>
