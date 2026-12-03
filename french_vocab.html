@@ -451,8 +451,8 @@ function renderBrowse(){
   document.getElementById("resultCount").textContent = `${rows.length} words`;
 
   const body = document.getElementById("browseBody");
-  const MAX_RENDER = 500;
-  const shown = rows.slice(0, MAX_RENDER);
+  const MAX_RENDER = 0;
+  const shown = MAX_RENDER === 0 ? rows: rows.slice(0, MAX_RENDER);
   body.innerHTML = shown.map(d=>`
     <tr>
       <td class="fr">${d.fr}</td>
@@ -462,7 +462,7 @@ function renderBrowse(){
       <td class="small">${d.type}</td>
     </tr>
   `).join("");
-  if(rows.length > MAX_RENDER){
+  if(rows.length > MAX_RENDER && MAX_RENDER > 0){
     body.innerHTML += `<tr><td colspan="5" class="small" style="text-align:center; padding:14px;">…and ${rows.length-MAX_RENDER} more. Narrow your search to see them.</td></tr>`;
   }
 }
